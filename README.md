@@ -41,13 +41,11 @@ text_editor_app/
 
 ## ⚙️ How to Run
 
-```bash
-git clone https://github.com/your-username/advanced-text-editor.git
+
+git clone https://github.com/manjeet-ai-git/advanced-text-editor.git
 cd advanced-text-editor
 python main.py
 
-
----
 🎯 Project Objective
 
 This project was built to understand:
